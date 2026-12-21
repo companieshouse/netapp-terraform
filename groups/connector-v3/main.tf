@@ -2,16 +2,16 @@
 # Providers
 # ------------------------------------------------------------------------------
 terraform {
-  required_version = ">= 1.3"
+  required_version = ">= 1.3, < 2.0"
 
   required_providers {
     aws = {
       source  = "hashicorp/aws"
-      version = ">= 5.37.0, < 6.0"
+      version = "5.100.0"
     }
     vault = {
       source  = "hashicorp/vault"
-      version = ">= 2.0.0"
+      version = "5.14.0"
     }
     netapp-cloudmanager = {
       source  = "NetApp/netapp-cloudmanager"
